@@ -14,8 +14,9 @@ clawsandbox <command> --help    # Show help for a specific command
 Create one or more OpenClaw instances.
 
 ```bash
-clawsandbox create <N>          # Create N instances (image must be pre-built)
-clawsandbox create <N> --pull   # Create N instances, pull image from registry if not found locally
+clawsandbox create <N>                              # Create N instances (image must be pre-built)
+clawsandbox create <N> --pull                       # Create N instances, pull image from registry if not found locally
+clawsandbox create <N> --from-snapshot "Soul Name"  # Create N instances from a saved soul
 ```
 
 Each instance runs in its own Docker container with:
@@ -85,6 +86,26 @@ View instance logs.
 ```bash
 clawsandbox logs <name>       # Show recent logs
 clawsandbox logs <name> -f    # Follow (stream) logs in real time
+```
+
+### `snapshot`
+
+Save, list, and delete instance souls.
+
+```bash
+clawsandbox snapshot save <instance>                           # Save with auto-generated name
+clawsandbox snapshot save <instance> --name "My Soul"          # Save with custom name
+clawsandbox snapshot save <instance> --name "My Soul" --description "Production config"
+clawsandbox snapshot list                                      # List all saved souls
+clawsandbox snapshot delete <soul-name>                        # Delete a saved soul
+```
+
+Souls are stored at `~/.clawsandbox/snapshots/`. See [[Soul Archive]] for details on what data is included.
+
+To create an instance from a saved soul:
+
+```bash
+clawsandbox create 1 --from-snapshot "My Soul"
 ```
 
 ### `dashboard`

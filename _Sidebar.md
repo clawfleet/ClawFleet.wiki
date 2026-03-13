@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Dashboard Guide]]
+- [[Soul Archive]]
 
 **LLM Providers**
 

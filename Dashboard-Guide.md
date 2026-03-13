@@ -14,7 +14,7 @@ The Dashboard has three main sections in the sidebar:
 | Section | Pages | Purpose |
 |---------|-------|---------|
 | **Assets** | Model Config, Channel Config | Manage your LLM API keys and messaging bot tokens |
-| **Fleet** | Instances | Create, configure, and control your OpenClaw instances |
+| **Fleet** | Instances, Soul Archive | Create, configure, and control your OpenClaw instances; save and clone souls |
 | **System** | Image | Build and manage the sandbox Docker image |
 
 ## Asset management
@@ -87,9 +87,10 @@ Each instance appears as a card showing:
 | Action | Description |
 |--------|-------------|
 | **Configure** | Assign a model config and (optionally) a channel config |
+| **Save Soul** | Save the instance's soul (personality, memory, model config) to the Soul Archive. Only available on configured instances. |
 | **Desktop** | Open the instance detail page with embedded noVNC desktop |
-| **Start** | Start a stopped instance |
-| **Stop** | Stop a running instance |
+| **Suspend** | Suspend a running instance (like an employee taking leave — state is preserved) |
+| **Resume** | Resume a suspended instance (employee returns to work — picks up where they left off) |
 | **Destroy** | Remove the instance container (data is preserved by default) |
 
 ### Configuring an instance
@@ -113,6 +114,41 @@ Click **Desktop** on any running instance to open its detail page, which shows:
 - **Open in new tab** — for a larger view
 - **Live logs** — real-time container log output
 - **Resource charts** — CPU and memory usage over time
+
+## Soul Archive
+
+The Soul Archive lets you save a configured instance's entire state — personality, conversation memory, model config, and agent data — and load it into new instances.
+
+### What a soul contains
+
+| Data | Description |
+|------|-------------|
+| `SOUL.md` | Personality definition — who the claw is |
+| `IDENTITY.md`, `USER.md` | Identity and memory of the owner |
+| `agents/` | API keys, agent config, and **conversation history** |
+| `openclaw.json` | Model and provider config (channels excluded) |
+| `.configured` | Auto-recovery marker (gateway auto-starts on resume) |
+
+**Not included:** Channel assignments (exclusive resources — must be assigned separately) and ephemeral session data.
+
+### Saving a soul
+
+1. Click **Save Soul** on a configured, running instance
+2. Enter a name (supports letters, numbers, Chinese, spaces, hyphens, underscores)
+3. Optionally add a description
+4. Click **Save Soul**
+
+### Loading a soul into a new instance
+
+1. Click **+ Create Instances**
+2. In the **Load Soul** dropdown, select a saved soul
+3. Click **Create** — the new instance inherits all knowledge and personality
+4. The new instance auto-starts its gateway (no manual configure needed)
+5. Assign a channel if needed
+
+### Managing souls
+
+Navigate to **Fleet → Soul Archive** to see all saved souls. Each entry shows the source instance, creation time, and size. Click **Delete** to remove a soul.
 
 ## Image management
 

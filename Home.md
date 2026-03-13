@@ -30,6 +30,7 @@ If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an 
 
 ### Dashboard
 - [[Dashboard Guide]] — sidebar navigation, asset management, fleet management, image management
+- [[Soul Archive]] — save, browse, and clone instance souls
 
 ### LLM Provider guides
 - [[Anthropic (Claude)|Provider-Anthropic]] — Claude Sonnet, Haiku
