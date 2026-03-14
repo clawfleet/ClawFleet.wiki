@@ -59,10 +59,10 @@ A channel config stores a messaging platform bot token (or App ID + App Secret f
 
 | Channel | Credentials | Bot-to-bot | Setup difficulty | Guide |
 |---------|------------|------------|-----------------|-------|
-| [Telegram](Channel-Telegram) | Bot token | ✗ | ★☆☆☆☆ | Just message @BotFather |
-| [Discord](Channel-Discord) | Bot token | ✓ | ★★☆☆☆ | Developer Portal, enable Message Content Intent |
-| [Slack](Channel-Slack) | Bot token (`xoxb-`) | ✓ | ★★★☆☆ | OAuth scopes, Socket Mode, event subscriptions |
-| [Lark](Channel-Lark) | App ID + App Secret | ✗ | ★★★★☆ | Permissions, two-phase publish, WebSocket event subscription |
+| [Telegram](Channel-Telegram) | Bot token | :x: | ★☆☆☆☆ | Just message @BotFather |
+| [Discord](Channel-Discord) | Bot token | :white_check_mark: | ★★☆☆☆ | Developer Portal, enable Message Content Intent |
+| [Slack](Channel-Slack) | Bot token (`xoxb-`) | :white_check_mark: | ★★★☆☆ | OAuth scopes, Socket Mode, event subscriptions |
+| [Lark](Channel-Lark) | App ID + App Secret | :x: | ★★★★☆ | Permissions, two-phase publish, WebSocket event subscription |
 
 **To add a channel config:**
 1. Click **+ Add Channel Config**
