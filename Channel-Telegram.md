@@ -2,6 +2,8 @@
 
 Connect your OpenClaw instances to Telegram so users can chat with your AI assistant via Telegram messages.
 
+> **Bot-to-bot messaging:** Telegram does not support bot-to-bot message delivery. If you need multiple bots to communicate with each other in group chats, consider [Discord](Channel-Discord) or [Slack](Channel-Slack) instead.
+
 ## Overview
 
 | Detail | Value |

@@ -55,7 +55,14 @@ A channel config stores a messaging platform bot token (or App ID + App Secret f
 - **Validation required** — you must click **Test** and see "Validated" before saving
 - **Lark is different** — it uses App ID + App Secret instead of a single bot token
 
-**Supported channels:** Telegram, Discord, Slack, Lark
+**Supported channels:**
+
+| Channel | Bot-to-bot messaging |
+|---------|---------------------|
+| Telegram | Not supported (platform limitation) |
+| Discord | Supported |
+| Slack | Supported |
+| Lark | Not supported (platform limitation) |
 
 **To add a channel config:**
 1. Click **+ Add Channel Config**

@@ -2,6 +2,8 @@
 
 Connect your OpenClaw instances to Discord so users can chat with your AI assistant in Discord servers.
 
+> **Bot-to-bot messaging: Supported.** Discord delivers messages between bots. ClawSandbox automatically configures `allowBots` so bots can @mention and respond to each other in group chats.
+
 ## Overview
 
 | Detail | Value |

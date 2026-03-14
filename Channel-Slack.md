@@ -2,6 +2,8 @@
 
 Connect your OpenClaw instances to Slack so users can chat with your AI assistant in Slack workspaces.
 
+> **Bot-to-bot messaging: Supported.** Slack delivers messages between bots. ClawSandbox automatically configures `allowBots` so bots can @mention and respond to each other in channels.
+
 ## Overview
 
 | Detail | Value |
