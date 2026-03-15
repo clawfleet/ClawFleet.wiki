@@ -17,11 +17,11 @@ If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an 
 
 | Step | What to do | Time |
 |------|-----------|------|
-| 1 | [[Install ClawSandbox|Getting-Started#1-install]] | 2 min |
-| 2 | [[Launch the Dashboard|Getting-Started#2-launch-the-dashboard]] | 30 sec |
-| 3 | [[Build the sandbox image|Getting-Started#3-build-the-image]] | 5 min (one-time) |
-| 4 | [[Add an LLM provider|Getting-Started#4-add-an-llm-provider]] | 1 min |
-| 5 | [[Create and configure an instance|Getting-Started#5-create-and-configure-your-first-instance]] | 1 min |
+| 1 | [Install ClawSandbox](Getting-Started#1-install) | 2 min |
+| 2 | [Launch the Dashboard](Getting-Started#2-launch-the-dashboard) | 30 sec |
+| 3 | [Build the sandbox image](Getting-Started#3-build-the-image) | 5 min (one-time) |
+| 4 | [Add an LLM provider](Getting-Started#4-add-an-llm-provider) | 1 min |
+| 5 | [Create and configure an instance](Getting-Started#5-create-and-configure-your-first-instance) | 1 min |
 
 ## Page index
 
