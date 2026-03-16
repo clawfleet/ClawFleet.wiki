@@ -13,7 +13,7 @@ The Dashboard has three main sections in the sidebar:
 
 | Section | Pages | Purpose |
 |---------|-------|---------|
-| **Assets** | Model Config, Channel Config | Manage your LLM API keys and messaging bot tokens |
+| **Assets** | Model Config, Channel Config, Character Config | Manage LLM API keys, messaging bot tokens, and character personas |
 | **Fleet** | Instances, Soul Archive | Create, configure, and control your OpenClaw instances; save and clone souls |
 | **System** | Image | Build and manage the sandbox Docker image |
 
@@ -71,6 +71,23 @@ A channel config stores a messaging platform bot token (or App ID + App Secret f
 4. Click **Test** to validate
 5. Click **Configure** to save
 
+### Character Config
+
+A character config defines a reusable persona — the "soul" of an instance.
+
+**Key points:**
+- **Characters are shared** — multiple instances can use the same character simultaneously
+- **No validation needed** — characters are saved immediately (no API call required)
+- **Fields:** Name (required), Bio, Background, Communication Style, Topics of Interest, Personality Traits
+- **Injection:** When assigned to an instance, the character is rendered into OpenClaw's `SOUL.md` file and injected into the container before the gateway starts
+
+**To add a character:**
+1. Click **+ Add Character**
+2. Fill in the name and any persona fields
+3. Click **Configure** to save
+
+See [[Characters & Skills]] for the full guide.
+
 ## Fleet management
 
 ### Creating instances
@@ -93,7 +110,8 @@ Each instance appears as a card showing:
 
 | Action | Description |
 |--------|-------------|
-| **Configure** | Assign a model config and (optionally) a channel config |
+| **Configure** | Assign a model, character, and channel config |
+| **Skills** | Browse and manage skills for this instance (bundled + ClawHub community) |
 | **Save Soul** | Save the instance's soul (personality, memory, model config) to the Soul Archive. Only available on configured instances. |
 | **Desktop** | Open the instance detail page with embedded noVNC desktop |
 | **Suspend** | Suspend a running instance (like an employee taking leave — state is preserved) |
@@ -103,9 +121,10 @@ Each instance appears as a card showing:
 ### Configuring an instance
 
 1. Click **Configure** on the instance card
-2. Select a **Model Config** from the dropdown
-3. Optionally select a **Channel Config**
-4. Click **Configure**
+2. Select a **Model Config** from the list
+3. Optionally select a **Character Config** (assigns a persona)
+4. Optionally select a **Channel Config**
+5. Click **Configure**
 
 ClawSandbox handles everything automatically:
 - Sets up the LLM provider, API key, and model

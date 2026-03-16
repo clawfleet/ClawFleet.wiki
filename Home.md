@@ -8,7 +8,7 @@ If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an 
 
 ## What you get
 
-- **Multiple AI assistants** running simultaneously, each with its own LLM provider and messaging channel
+- **Multiple AI assistants** running simultaneously, each with its own persona, skills, LLM provider, and messaging channel
 - **Full isolation** — every instance runs in its own Docker container with a dedicated desktop
 - **Zero extra cost** — the only ongoing expense is LLM API usage (and some providers offer free tiers)
 - **Web Dashboard** — manage everything from your browser
@@ -30,6 +30,7 @@ If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an 
 
 ### Dashboard
 - [[Dashboard Guide]] — sidebar navigation, asset management, fleet management, image management
+- [[Characters & Skills]] — persona system and skill management
 - [[Soul Archive]] — save, browse, and clone instance souls
 
 ### LLM Provider guides

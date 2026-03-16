@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Dashboard Guide]]
+- [[Characters & Skills]]
 - [[Soul Archive]]
 
 **LLM Providers**
