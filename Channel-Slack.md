@@ -2,13 +2,13 @@
 
 Connect your OpenClaw instances to Slack so users can chat with your AI assistant in Slack workspaces.
 
-> **Bot-to-bot messaging: Supported.** Slack delivers messages between bots. ClawSandbox automatically configures `allowBots` so bots can @mention and respond to each other in channels.
+> **Bot-to-bot messaging: Supported.** Slack delivers messages between bots. ClawFleet automatically configures `allowBots` so bots can @mention and respond to each other in channels.
 
 ## Overview
 
 | Detail | Value |
 |--------|-------|
-| Channel name in ClawSandbox | `slack` |
+| Channel name in ClawFleet | `slack` |
 | Token prefix | `xoxb-*` |
 | App creation | [api.slack.com/apps](https://api.slack.com/apps) |
 
@@ -60,14 +60,14 @@ Connect your OpenClaw instances to Slack so users can chat with your AI assistan
 
 ## Step 2: Add in Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Channel Config**
 3. Click **+ Add Channel Config**
 4. Fill in the form:
    - **Name**: e.g. "Slack Bot 1"
    - **Channel**: select **Slack**
    - **Bot Token**: paste your `xoxb-*` token
-5. Click **Test** — ClawSandbox calls the Slack `auth.test` API to validate the token. Wait for "Validated" to appear.
+5. Click **Test** — ClawFleet calls the Slack `auth.test` API to validate the token. Wait for "Validated" to appear.
 6. Click **Configure** to save
 
 ## Step 3: Assign to an instance

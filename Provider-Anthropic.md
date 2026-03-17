@@ -6,7 +6,7 @@ Use Anthropic's Claude models to power your OpenClaw instances.
 
 | Detail | Value |
 |--------|-------|
-| Provider name in ClawSandbox | `anthropic` |
+| Provider name in ClawFleet | `anthropic` |
 | API key prefix | `sk-ant-*` |
 | Preset models | `claude-opus-4-6`, `claude-sonnet-4-6` |
 | API docs | [docs.anthropic.com](https://docs.anthropic.com/) |
@@ -23,7 +23,7 @@ Use Anthropic's Claude models to power your OpenClaw instances.
 
 ## Step 2: Add in Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Model Config**
 3. Click **+ Add Model Config**
 4. Fill in the form:

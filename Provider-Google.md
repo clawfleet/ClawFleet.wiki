@@ -6,7 +6,7 @@ Use Google's Gemini models to power your OpenClaw instances.
 
 | Detail | Value |
 |--------|-------|
-| Provider name in ClawSandbox | `google` |
+| Provider name in ClawFleet | `google` |
 | API key prefix | `AIza*` |
 | Preset models | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
 | API docs | [ai.google.dev/docs](https://ai.google.dev/docs) |
@@ -24,7 +24,7 @@ Use Google's Gemini models to power your OpenClaw instances.
 
 ## Step 2: Add in Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Model Config**
 3. Click **+ Add Model Config**
 4. Fill in the form:

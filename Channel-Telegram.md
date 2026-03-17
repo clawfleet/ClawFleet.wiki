@@ -8,7 +8,7 @@ Connect your OpenClaw instances to Telegram so users can chat with your AI assis
 
 | Detail | Value |
 |--------|-------|
-| Channel name in ClawSandbox | `telegram` |
+| Channel name in ClawFleet | `telegram` |
 | Token format | `123456789:ABCdef...` (numeric ID + colon + alphanumeric string) |
 | Bot creation | [@BotFather](https://t.me/BotFather) on Telegram |
 
@@ -26,14 +26,14 @@ Connect your OpenClaw instances to Telegram so users can chat with your AI assis
 
 ## Step 2: Add in Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Channel Config**
 3. Click **+ Add Channel Config**
 4. Fill in the form:
    - **Name**: e.g. "TG Bot 1"
    - **Channel**: select **Telegram**
    - **Bot Token**: paste your bot token
-5. Click **Test** — ClawSandbox calls the Telegram `getMe` API to validate the token. Wait for "Validated" to appear.
+5. Click **Test** — ClawFleet calls the Telegram `getMe` API to validate the token. Wait for "Validated" to appear.
 6. Click **Configure** to save
 
 ## Step 3: Assign to an instance
@@ -44,7 +44,7 @@ Connect your OpenClaw instances to Telegram so users can chat with your AI assis
 4. Select your Telegram channel config from the **Channel Config** dropdown
 5. Click **Configure**
 
-ClawSandbox will automatically enable the Telegram plugin, register the bot, and set policies to accept messages from all users.
+ClawFleet will automatically enable the Telegram plugin, register the bot, and set policies to accept messages from all users.
 
 ## Step 4: Test
 

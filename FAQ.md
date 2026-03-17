@@ -8,11 +8,11 @@ macOS (Apple Silicon recommended) or Linux, with Docker Desktop installed and ru
 
 **Q: Does it work on Intel Macs?**
 
-ClawSandbox builds Docker images using your host architecture. It should work on Intel Macs, but Apple Silicon is recommended for better performance.
+ClawFleet builds Docker images using your host architecture. It should work on Intel Macs, but Apple Silicon is recommended for better performance.
 
 **Q: Do I need a cloud server?**
 
-No. ClawSandbox runs entirely on your local machine. The only external cost is LLM API usage.
+No. ClawFleet runs entirely on your local machine. The only external cost is LLM API usage.
 
 ## Configuration
 
@@ -28,9 +28,9 @@ Yes. **Models are shared** — any number of instances can use the same model co
 
 No. **Channels are exclusive** — each channel config can only be assigned to one instance at a time. If you need multiple instances on the same platform, create a separate bot for each.
 
-**Q: What does ClawSandbox configure automatically?**
+**Q: What does ClawFleet configure automatically?**
 
-When you assign a model and channel to an instance, ClawSandbox automatically:
+When you assign a model and channel to an instance, ClawFleet automatically:
 - Runs the OpenClaw onboarding with your API key
 - Sets the default model
 - Enables the channel plugin
@@ -81,11 +81,11 @@ This destroys all instances (including data), stops the Dashboard, and removes a
 
 **Q: Where is instance data stored?**
 
-Instance data is stored at `~/.clawsandbox/data/<name>/openclaw/` on the host, mapped to `/home/node/.openclaw` inside each container. Data survives container restarts and `destroy` (unless you use `--purge`).
+Instance data is stored at `~/.clawfleet/data/<name>/openclaw/` on the host, mapped to `/home/node/.openclaw` inside each container. Data survives container restarts and `destroy` (unless you use `--purge`).
 
 **Q: How do I reconfigure an instance?**
 
-Click **Configure** again on the instance card and select new model/channel configs. ClawSandbox will stop the existing gateway, apply the new configuration, and restart it.
+Click **Configure** again on the instance card and select new model/channel configs. ClawFleet will stop the existing gateway, apply the new configuration, and restart it.
 
 **Q: My instance won't start — port conflict.**
 
@@ -94,7 +94,7 @@ If another process is using ports `690N` or `1878N`, the instance can't start. S
 **Q: How do I view logs for debugging?**
 
 - **Dashboard:** Click **Desktop** on an instance card to see live logs on the detail page
-- **CLI:** `clawsandbox logs <name> -f` to stream logs in real time
+- **CLI:** `clawfleet logs <name> -f` to stream logs in real time
 
 **Q: Can I access the instance desktop without the Dashboard?**
 

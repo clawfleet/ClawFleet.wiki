@@ -54,21 +54,21 @@ Click **Delete** to permanently remove a soul.
 
 ```bash
 # Save a soul
-clawsandbox snapshot save claw-1 --name "Desmond The Engineer"
-clawsandbox snapshot save claw-1 --name "工程师之魂" --description "Senior engineer config"
+clawfleet snapshot save claw-1 --name "Desmond The Engineer"
+clawfleet snapshot save claw-1 --name "工程师之魂" --description "Senior engineer config"
 
 # List all souls
-clawsandbox snapshot list
+clawfleet snapshot list
 
 # Create an instance from a soul
-clawsandbox create 1 --from-snapshot "Desmond The Engineer"
+clawfleet create 1 --from-snapshot "Desmond The Engineer"
 
 # Delete a soul
-clawsandbox snapshot delete "Desmond The Engineer"
+clawfleet snapshot delete "Desmond The Engineer"
 ```
 
 ## How it works
 
-Souls are stored on disk at `~/.clawsandbox/snapshots/<name>/openclaw/`. Metadata (name, source, timestamp, size, model asset reference) is persisted in `~/.clawsandbox/snapshots.json`.
+Souls are stored on disk at `~/.clawfleet/snapshots/<name>/openclaw/`. Metadata (name, source, timestamp, size, model asset reference) is persisted in `~/.clawfleet/snapshots.json`.
 
 When loading a soul into a new instance, all files are copied into the instance's data directory before the container starts. The `.configured` marker triggers the entrypoint script to enable gateway autostart, so the instance comes up fully operational.

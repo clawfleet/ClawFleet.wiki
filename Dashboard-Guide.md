@@ -1,9 +1,9 @@
 # Dashboard Guide
 
-The ClawSandbox Web Dashboard lets you manage your entire OpenClaw fleet from a browser. Launch it with:
+The ClawFleet Web Dashboard lets you manage your entire OpenClaw fleet from a browser. Launch it with:
 
 ```bash
-clawsandbox dashboard serve
+clawfleet dashboard serve
 # Open http://localhost:8080
 ```
 
@@ -126,7 +126,7 @@ Each instance appears as a card showing:
 4. Optionally select a **Channel Config**
 5. Click **Configure**
 
-ClawSandbox handles everything automatically:
+ClawFleet handles everything automatically:
 - Sets up the LLM provider, API key, and model
 - Enables the messaging channel plugin
 - Starts the OpenClaw gateway

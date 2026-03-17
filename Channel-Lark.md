@@ -8,11 +8,11 @@ Connect your OpenClaw instances to Lark (Feishu) so users can chat with your AI 
 
 | Detail | Value |
 |--------|-------|
-| Channel name in ClawSandbox | `lark` |
+| Channel name in ClawFleet | `lark` |
 | Credentials | **App ID** + **App Secret** (not a single token) |
 | App creation | [open.feishu.cn](https://open.feishu.cn/) |
 
-> **Lark is different from other channels.** It uses an App ID and App Secret pair instead of a single bot token. The ClawSandbox Dashboard form adapts automatically when you select Lark.
+> **Lark is different from other channels.** It uses an App ID and App Secret pair instead of a single bot token. The ClawFleet Dashboard form adapts automatically when you select Lark.
 
 ## Step 1: Create a Lark app
 
@@ -53,9 +53,9 @@ Connect your OpenClaw instances to Lark (Feishu) so users can chat with your AI 
 2. Set the availability scope to **All Employees**
 3. Submit for review and publish. Enterprise internal apps are usually auto-approved.
 
-## Step 6: Add in ClawSandbox Dashboard
+## Step 6: Add in ClawFleet Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Channel Config**
 3. Click **+ Add Channel Config**
 4. Fill in the form:
@@ -63,7 +63,7 @@ Connect your OpenClaw instances to Lark (Feishu) so users can chat with your AI 
    - **Channel**: select **Lark**
    - **App ID**: paste your App ID
    - **App Secret**: paste your App Secret
-5. Click **Test** — ClawSandbox calls the Feishu `tenant_access_token` API to validate the credentials. Wait for "Validated" to appear.
+5. Click **Test** — ClawFleet calls the Feishu `tenant_access_token` API to validate the credentials. Wait for "Validated" to appear.
 6. Click **Configure** to save
 7. Go to **Fleet > Instances**, click **Configure** on the target instance
 8. Select a **Model Config** (required) and the Lark channel config from the **Channel Config** dropdown
@@ -78,7 +78,7 @@ Connect your OpenClaw instances to Lark (Feishu) so users can chat with your AI 
 3. Add the event: `im.message.receive_v1` (Receive Message)
 4. In the left sidebar, click **Version Management & Release** > create and publish a second version
 
-> On first configuration, if Step 6 (ClawSandbox binding) has not been completed, the long connection option will be unavailable.
+> On first configuration, if Step 6 (ClawFleet binding) has not been completed, the long connection option will be unavailable.
 
 ## Step 8: Verify the bot
 
@@ -94,7 +94,7 @@ After completing all steps, both group @mention and direct message interactions 
 
 - **One app per instance** — each Lark App ID + App Secret pair can only be assigned to one instance at a time
 - **Internal vs. public apps** — for personal use, an internal (enterprise) app is sufficient and doesn't require external review
-- **Feishu vs. Lark** — Feishu is the Chinese domestic version, Lark is the international version. Both use the same developer platform. ClawSandbox validates against the Feishu API endpoint (`open.feishu.cn`).
+- **Feishu vs. Lark** — Feishu is the Chinese domestic version, Lark is the international version. Both use the same developer platform. ClawFleet validates against the Feishu API endpoint (`open.feishu.cn`).
 - **No bot-to-bot messaging** — Feishu does not deliver message events between bots. This is a platform limitation.
 
 ## Troubleshooting
@@ -120,7 +120,7 @@ After completing all steps, both group @mention and direct message interactions 
 - Ensure the second version is published (Step 7)
 
 **"Long connection" option is unavailable in event subscription**
-- Complete Step 6 (ClawSandbox binding) first — the WebSocket connection must be established before this option becomes available
+- Complete Step 6 (ClawFleet binding) first — the WebSocket connection must be established before this option becomes available
 
 **Bot doesn't respond**
 - Verify the app has all 6 required permissions (Step 3)

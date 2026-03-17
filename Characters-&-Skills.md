@@ -1,6 +1,6 @@
 # Characters & Skills
 
-ClawSandbox lets you give each instance a unique personality and skill set — turning generic AI assistants into specialized team members.
+ClawFleet lets you give each instance a unique personality and skill set — turning generic AI assistants into specialized team members.
 
 ## Characters
 
@@ -8,7 +8,7 @@ A **Character** is a reusable persona definition. Think of it as a "job descript
 
 ### How it works
 
-When you assign a character to an instance, ClawSandbox renders the character fields into OpenClaw's `SOUL.md` file — the core personality definition that the agent reads on every conversation turn. The character persists across all channels and sessions.
+When you assign a character to an instance, ClawFleet renders the character fields into OpenClaw's `SOUL.md` file — the core personality definition that the agent reads on every conversation turn. The character persists across all channels and sessions.
 
 ### Character fields
 

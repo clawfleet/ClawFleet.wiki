@@ -12,28 +12,28 @@ This guide takes you from zero to a running OpenClaw instance connected to an LL
 ## 1. Install
 
 ```bash
-git clone https://github.com/weiyong1024/ClawSandbox.git
-cd ClawSandbox
+git clone https://github.com/weiyong1024/ClawFleet.git
+cd ClawFleet
 make build
 ```
 
-This compiles the `clawsandbox` binary into `bin/clawsandbox`.
+This compiles the `clawfleet` binary into `bin/clawfleet`.
 
-Optionally install it to your system PATH so you can run `clawsandbox` from anywhere:
+Optionally install it to your system PATH so you can run `clawfleet` from anywhere:
 
 ```bash
 sudo make install
 ```
 
-> If you skip `make install`, use `./bin/clawsandbox` instead of `clawsandbox` in all commands below.
+> If you skip `make install`, use `./bin/clawfleet` instead of `clawfleet` in all commands below.
 
 ## 2. Launch the Dashboard
 
 ```bash
-clawsandbox dashboard serve
+clawfleet dashboard serve
 ```
 
-Open [http://localhost:8080](http://localhost:8080) in your browser. You'll see the ClawSandbox Web Dashboard.
+Open [http://localhost:8080](http://localhost:8080) in your browser. You'll see the ClawFleet Web Dashboard.
 
 ## 3. Build the image
 
@@ -46,7 +46,7 @@ Before creating instances, you need to build the sandbox Docker image (one-time,
 Alternatively, build from the CLI:
 
 ```bash
-clawsandbox build
+clawfleet build
 ```
 
 ## 4. Add an LLM provider
@@ -85,7 +85,7 @@ For step-by-step instructions on getting an API key, see the provider guides:
 3. Optionally select a **Channel Config** (if you've added one — see channel guides)
 4. Click **Configure**
 
-ClawSandbox will automatically:
+ClawFleet will automatically:
 - Set up the LLM provider and model
 - Enable and connect the messaging channel (if selected)
 - Set DM and group policies to "open" so the bot responds to all messages

@@ -6,7 +6,7 @@ Use OpenAI's GPT and reasoning models to power your OpenClaw instances.
 
 | Detail | Value |
 |--------|-------|
-| Provider name in ClawSandbox | `openai` |
+| Provider name in ClawFleet | `openai` |
 | API key prefix | `sk-*` |
 | Preset models | `gpt-5.4`, `o3`, `gpt-5-mini` |
 | API docs | [platform.openai.com/docs](https://platform.openai.com/docs) |
@@ -24,7 +24,7 @@ Use OpenAI's GPT and reasoning models to power your OpenClaw instances.
 
 ## Step 2: Add in Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Model Config**
 3. Click **+ Add Model Config**
 4. Fill in the form:

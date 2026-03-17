@@ -6,7 +6,7 @@ Use DeepSeek's models to power your OpenClaw instances.
 
 | Detail | Value |
 |--------|-------|
-| Provider name in ClawSandbox | `deepseek` |
+| Provider name in ClawFleet | `deepseek` |
 | Preset models | `deepseek-chat`, `deepseek-reasoner` |
 | API docs | [platform.deepseek.com/api-docs](https://platform.deepseek.com/api-docs) |
 
@@ -22,7 +22,7 @@ Use DeepSeek's models to power your OpenClaw instances.
 
 ## Step 2: Add in Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Model Config**
 3. Click **+ Add Model Config**
 4. Fill in the form:

@@ -2,13 +2,13 @@
 
 Connect your OpenClaw instances to Discord so users can chat with your AI assistant in Discord servers.
 
-> **Bot-to-bot messaging: Supported.** Discord delivers messages between bots. ClawSandbox automatically configures `allowBots` so bots can @mention and respond to each other in group chats.
+> **Bot-to-bot messaging: Supported.** Discord delivers messages between bots. ClawFleet automatically configures `allowBots` so bots can @mention and respond to each other in group chats.
 
 ## Overview
 
 | Detail | Value |
 |--------|-------|
-| Channel name in ClawSandbox | `discord` |
+| Channel name in ClawFleet | `discord` |
 | Token type | Bot token |
 | Bot creation | [Discord Developer Portal](https://discord.com/developers/applications) |
 
@@ -41,14 +41,14 @@ This is required for the bot to read message text:
 
 ## Step 2: Add in Dashboard
 
-1. Open the ClawSandbox Dashboard ([http://localhost:8080](http://localhost:8080))
+1. Open the ClawFleet Dashboard ([http://localhost:8080](http://localhost:8080))
 2. In the sidebar, click **Assets > Channel Config**
 3. Click **+ Add Channel Config**
 4. Fill in the form:
    - **Name**: e.g. "Discord Bot 1"
    - **Channel**: select **Discord**
    - **Bot Token**: paste your bot token
-5. Click **Test** — ClawSandbox calls the Discord `users/@me` API to validate the token. Wait for "Validated" to appear.
+5. Click **Test** — ClawFleet calls the Discord `users/@me` API to validate the token. Wait for "Validated" to appear.
 6. Click **Configure** to save
 
 ## Step 3: Assign to an instance
