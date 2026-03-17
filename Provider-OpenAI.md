@@ -8,7 +8,7 @@ Use OpenAI's GPT and reasoning models to power your OpenClaw instances.
 |--------|-------|
 | Provider name in ClawSandbox | `openai` |
 | API key prefix | `sk-*` |
-| Preset models | `gpt-4o`, `gpt-4o-mini`, `o3-mini` |
+| Preset models | `gpt-5.4`, `o3`, `gpt-5-mini` |
 | API docs | [platform.openai.com/docs](https://platform.openai.com/docs) |
 
 ## Step 1: Get an API key
@@ -28,10 +28,10 @@ Use OpenAI's GPT and reasoning models to power your OpenClaw instances.
 2. In the sidebar, click **Assets > Model Config**
 3. Click **+ Add Model Config**
 4. Fill in the form:
-   - **Name**: e.g. "GPT-4o Production"
+   - **Name**: e.g. "GPT-5.4 Production"
    - **Provider**: select **OpenAI**
    - **API Key**: paste your `sk-*` key
-   - **Model**: select `gpt-4o` (recommended), `gpt-4o-mini`, or `o3-mini`
+   - **Model**: select `gpt-5.4` (recommended), `o3`, or `gpt-5-mini`
 5. Click **Test** — wait for "Validated" to appear
 6. Click **Configure** to save
 
@@ -46,9 +46,9 @@ Use OpenAI's GPT and reasoning models to power your OpenClaw instances.
 ## Pricing notes
 
 - OpenAI uses a prepaid credits model
-- `gpt-4o` is the flagship model — best quality, moderate cost
-- `gpt-4o-mini` is significantly cheaper, good for high-volume tasks
-- `o3-mini` is a reasoning model — best for tasks requiring multi-step logic
+- `gpt-5.4` is the flagship model — best intelligence, 1M context window, $2.50/MTok input
+- `o3` is the strongest reasoning model — best for tasks requiring deep multi-step logic
+- `gpt-5-mini` is fast and cost-effective — $0.25/MTok input, great for high-volume tasks
 - Check [openai.com/pricing](https://openai.com/pricing) for current rates
 
 ## Troubleshooting

@@ -8,7 +8,7 @@ Use Anthropic's Claude models to power your OpenClaw instances.
 |--------|-------|
 | Provider name in ClawSandbox | `anthropic` |
 | API key prefix | `sk-ant-*` |
-| Preset models | `claude-sonnet-4-6`, `claude-haiku-4-5-20251001` |
+| Preset models | `claude-opus-4-6`, `claude-sonnet-4-6` |
 | API docs | [docs.anthropic.com](https://docs.anthropic.com/) |
 
 ## Step 1: Get an API key
@@ -30,7 +30,7 @@ Use Anthropic's Claude models to power your OpenClaw instances.
    - **Name**: e.g. "Claude Sonnet"
    - **Provider**: select **Anthropic**
    - **API Key**: paste your `sk-ant-*` key
-   - **Model**: select `claude-sonnet-4-6` (recommended) or `claude-haiku-4-5-20251001`
+   - **Model**: select `claude-sonnet-4-6` (recommended) or `claude-opus-4-6` (most capable)
 5. Click **Test** — wait for "Validated" to appear
 6. Click **Configure** to save
 
@@ -46,7 +46,7 @@ Use Anthropic's Claude models to power your OpenClaw instances.
 
 - Anthropic uses a prepaid credits model — you buy credits, then API usage deducts from your balance
 - Claude Sonnet is the recommended balance of capability and cost
-- Claude Haiku is faster and cheaper, suitable for high-volume or simpler tasks
+- Claude Opus is the most capable model, ideal for complex reasoning and creative tasks
 - Check [anthropic.com/pricing](https://www.anthropic.com/pricing) for current rates
 
 ## Troubleshooting

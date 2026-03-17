@@ -35,9 +35,9 @@ A model config stores an LLM provider + API key + model combination.
 
 | Provider | Models |
 |----------|--------|
-| Anthropic | `claude-sonnet-4-6`, `claude-haiku-4-5-20251001` |
-| OpenAI | `gpt-4o`, `gpt-4o-mini`, `o3-mini` |
-| Google | `gemini-2.0-flash`, `gemini-2.5-pro` |
+| Anthropic | `claude-opus-4-6`, `claude-sonnet-4-6` |
+| OpenAI | `gpt-5.4`, `o3`, `gpt-5-mini` |
+| Google | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
 | DeepSeek | `deepseek-chat`, `deepseek-reasoner` |
 
 **To add a model config:**

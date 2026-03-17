@@ -8,7 +8,7 @@ Use Google's Gemini models to power your OpenClaw instances.
 |--------|-------|
 | Provider name in ClawSandbox | `google` |
 | API key prefix | `AIza*` |
-| Preset models | `gemini-2.0-flash`, `gemini-2.5-pro` |
+| Preset models | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
 | API docs | [ai.google.dev/docs](https://ai.google.dev/docs) |
 
 ## Step 1: Get an API key
@@ -28,10 +28,10 @@ Use Google's Gemini models to power your OpenClaw instances.
 2. In the sidebar, click **Assets > Model Config**
 3. Click **+ Add Model Config**
 4. Fill in the form:
-   - **Name**: e.g. "Gemini Flash"
+   - **Name**: e.g. "Gemini 3 Flash"
    - **Provider**: select **Google**
    - **API Key**: paste your `AIza*` key
-   - **Model**: select `gemini-2.0-flash` (recommended) or `gemini-2.5-pro`
+   - **Model**: select `gemini-3-flash-preview` (recommended), `gemini-3.1-pro-preview` (most capable), or `gemini-2.5-pro` (stable GA)
 5. Click **Test** — wait for "Validated" to appear
 6. Click **Configure** to save
 
@@ -46,8 +46,9 @@ Use Google's Gemini models to power your OpenClaw instances.
 ## Pricing notes
 
 - **Free tier available** — Google AI Studio provides a free tier with rate limits, making it a great choice to get started at zero cost
-- `gemini-2.0-flash` is fast and cost-effective for most tasks
-- `gemini-2.5-pro` is Google's most capable model
+- `gemini-3-flash-preview` — Pro-level intelligence at Flash pricing ($0.50/MTok input), best value
+- `gemini-3.1-pro-preview` — Google's most capable model, advanced reasoning ($2/MTok input)
+- `gemini-2.5-pro` — stable GA model, proven reliability for production workloads
 - Check [ai.google.dev/pricing](https://ai.google.dev/pricing) for current rates and free tier limits
 
 ## Troubleshooting

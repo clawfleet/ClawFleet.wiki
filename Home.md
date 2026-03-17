@@ -34,9 +34,9 @@ If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an 
 - [[Soul Archive]] — save, browse, and clone instance souls
 
 ### LLM Provider guides
-- [[Anthropic (Claude)|Provider-Anthropic]] — Claude Sonnet, Haiku
-- [[OpenAI (GPT)|Provider-OpenAI]] — GPT-4o, o3-mini
-- [[Google (Gemini)|Provider-Google]] — Gemini 2.0 Flash, Gemini 2.5 Pro
+- [[Anthropic (Claude)|Provider-Anthropic]] — Claude Opus, Sonnet
+- [[OpenAI (GPT)|Provider-OpenAI]] — GPT-5.4, o3, GPT-5-mini
+- [[Google (Gemini)|Provider-Google]] — Gemini 3.1 Pro, Gemini 3 Flash
 - [[DeepSeek|Provider-DeepSeek]] — DeepSeek Chat, DeepSeek Reasoner
 
 ### Messaging Channel guides
