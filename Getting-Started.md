@@ -100,3 +100,4 @@ Click **Desktop** on the instance card to open the embedded noVNC desktop in you
 - **Add a messaging channel** — connect your instance to Telegram, Discord, Slack, or Lark. See the channel guides in the sidebar.
 - **Scale up** — create more instances and assign different channels to build your AI workforce.
 - **Explore the Dashboard** — see the [[Dashboard Guide]] for a full walkthrough.
+- **Visit the website** — [clawfleet.io](https://clawfleet.io) for project updates and community links.

@@ -2,6 +2,8 @@
 
 > Your personal AI workforce — running on the hardware you already own.
 
+🌐 [clawfleet.io](https://clawfleet.io) · 💬 [Discord](https://discord.gg/b5ZSRyrqbt)
+
 ClawFleet lets you deploy and manage a fleet of isolated [OpenClaw](https://github.com/openclaw/openclaw) instances on a single machine. No cloud bills, no new hardware, no SaaS subscriptions — only the resources you already have.
 
 If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an entire OpenClaw fleet in minutes and connect each instance to the messaging platforms you already use.
