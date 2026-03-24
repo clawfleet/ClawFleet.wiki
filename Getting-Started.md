@@ -5,48 +5,61 @@ This guide takes you from zero to a running OpenClaw instance connected to an LL
 ## Prerequisites
 
 - **macOS** (Apple Silicon recommended) or **Linux**
-- **Docker Desktop** installed and running — [download here](https://www.docker.com/products/docker-desktop/)
-- **Git** (to clone the repo)
 - An API key from at least one LLM provider (see provider guides in the sidebar)
+
+> Docker is installed automatically by the install script if not already present.
 
 ## 1. Install
 
 ```bash
-git clone https://github.com/weiyong1024/ClawFleet.git
+curl -fsSL https://clawfleet.io/install.sh | sh
+```
+
+This single command will:
+1. Install Docker if needed (Colima on macOS, Docker Engine on Linux)
+2. Download and install the `clawfleet` CLI
+3. Pull the pre-built sandbox image (~1.4 GB)
+4. Start the Dashboard as a background daemon
+5. Open [http://localhost:8080](http://localhost:8080) in your browser
+
+<details>
+<summary>Manual install (advanced)</summary>
+
+```bash
+git clone https://github.com/clawfleet/ClawFleet.git
 cd ClawFleet
 make build
-```
-
-This compiles the `clawfleet` binary into `bin/clawfleet`.
-
-Optionally install it to your system PATH so you can run `clawfleet` from anywhere:
-
-```bash
 sudo make install
+clawfleet dashboard start
 ```
 
-> If you skip `make install`, use `./bin/clawfleet` instead of `clawfleet` in all commands below.
+This requires Go 1.25+ and Docker to be installed.
+</details>
 
-## 2. Launch the Dashboard
+## 2. Dashboard management
+
+The Dashboard runs as a background daemon with auto-restart:
 
 ```bash
-clawfleet dashboard serve
+clawfleet dashboard status    # Check if running
+clawfleet dashboard stop      # Stop the daemon
+clawfleet dashboard start     # Start the daemon
+clawfleet dashboard restart   # Restart the daemon
 ```
 
-Open [http://localhost:8080](http://localhost:8080) in your browser. You'll see the ClawFleet Web Dashboard.
+On macOS the daemon uses launchd (auto-starts on login). On Linux it uses systemd user services (or a PID-based fallback).
 
-## 3. Build the image
+## 3. Get the sandbox image
 
-Before creating instances, you need to build the sandbox Docker image (one-time, ~1.4 GB):
+The install script automatically pulls the pre-built image. You can also manage images from the Dashboard:
 
 1. In the Dashboard sidebar, click **System > Image**
-2. Click **Build Image**
-3. Wait for the build to complete (several minutes on first run)
+2. Click **Pull Image** (recommended) or **Build Image**
 
-Alternatively, build from the CLI:
+Alternatively, from the CLI:
 
 ```bash
-clawfleet build
+clawfleet build    # Build locally (offline use or customization)
 ```
 
 ## 4. Add an LLM provider

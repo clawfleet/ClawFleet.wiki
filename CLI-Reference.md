@@ -113,10 +113,21 @@ clawfleet create 1 --from-snapshot "My Soul"
 Manage the Web Dashboard.
 
 ```bash
-clawfleet dashboard serve     # Start the Web Dashboard (default: http://localhost:8080)
-clawfleet dashboard stop      # Stop the Web Dashboard
-clawfleet dashboard restart   # Restart the Web Dashboard
+clawfleet dashboard start     # Start as background daemon (auto-restart on crash)
+clawfleet dashboard stop      # Stop the daemon
+clawfleet dashboard restart   # Restart the daemon
+clawfleet dashboard status    # Show daemon status (running/stopped, PID, manager)
+clawfleet dashboard serve     # Start in foreground (for debugging)
 clawfleet dashboard open      # Open the Dashboard in your browser
+```
+
+The `start` command sets up a platform-native service:
+- **macOS**: LaunchAgent (`~/Library/LaunchAgents/io.clawfleet.dashboard.plist`) with KeepAlive and RunAtLoad
+- **Linux**: systemd user service (`~/.config/systemd/user/clawfleet.service`) with Restart=on-failure
+- **Fallback**: PID-based background process
+
+```bash
+clawfleet dashboard start --port 9090 --host 0.0.0.0   # Custom port and host
 ```
 
 ### `build`

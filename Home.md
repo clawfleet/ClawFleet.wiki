@@ -15,15 +15,18 @@ If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an 
 - **Zero extra cost** — the only ongoing expense is LLM API usage (and some providers offer free tiers)
 - **Web Dashboard** — manage everything from your browser
 
-## 10-minute quickstart roadmap
+## Quickstart
+
+```bash
+curl -fsSL https://clawfleet.io/install.sh | sh
+```
+
+One command installs everything (Docker, CLI, sandbox image) and opens the Dashboard. Then:
 
 | Step | What to do | Time |
 |------|-----------|------|
-| 1 | [Install ClawFleet](Getting-Started#1-install) | 2 min |
-| 2 | [Launch the Dashboard](Getting-Started#2-launch-the-dashboard) | 30 sec |
-| 3 | [Build the sandbox image](Getting-Started#3-build-the-image) | 5 min (one-time) |
-| 4 | [Add an LLM provider](Getting-Started#4-add-an-llm-provider) | 1 min |
-| 5 | [Create and configure an instance](Getting-Started#5-create-and-configure-your-first-instance) | 1 min |
+| 1 | [Add an LLM provider](Getting-Started#4-add-an-llm-provider) | 1 min |
+| 2 | [Create and configure an instance](Getting-Started#5-create-and-configure-your-first-instance) | 1 min |
 
 ## Page index
 
