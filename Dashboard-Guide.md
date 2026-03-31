@@ -28,21 +28,29 @@ A model config stores an LLM provider + API key + model combination.
 **Key points:**
 - **Models are shared** — multiple instances can use the same model config simultaneously
 - **Validation required** — you must click **Test** and see "Validated" before saving
-- **Supported providers:** Anthropic, OpenAI, Google, DeepSeek
-- **Custom models** — if the preset list doesn't include your model, select "Custom..." and enter the model name
+- **Supported providers:** ChatGPT (Codex), OpenAI, Anthropic, Google, DeepSeek
+- **ChatGPT (Codex)** is the recommended provider — uses your existing ChatGPT subscription via OAuth login, no API key needed
+- **Custom models** — type any model name in the Model field; presets are suggestions, not a hard limit
 
 **Preset models by provider:**
 
-| Provider | Models |
-|----------|--------|
-| Anthropic | `claude-opus-4-6`, `claude-sonnet-4-6` |
-| OpenAI | `gpt-5.4`, `o3`, `gpt-5-mini` |
-| Google | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
-| DeepSeek | `deepseek-chat`, `deepseek-reasoner` |
+| Provider | Authentication | Models |
+|----------|---------------|--------|
+| ChatGPT (Codex) ★ | OAuth (ChatGPT login) | `gpt-5.4`, `o3`, `gpt-5-mini` |
+| OpenAI | API Key (`sk-*`) | `gpt-5.4`, `o3`, `gpt-5-mini` |
+| Anthropic | API Key | `claude-opus-4-6`, `claude-sonnet-4-6` |
+| Google | API Key | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
+| DeepSeek | API Key | `deepseek-chat`, `deepseek-reasoner` |
 
-**To add a model config:**
+**To add a model config (ChatGPT Codex):**
 1. Click **+ Add Model Config**
-2. Enter a name, select the provider, paste your API key, choose a model
+2. Select **ChatGPT (Codex)** provider (default), choose a model
+3. Click **Login with ChatGPT** — authenticate in the popup window
+4. Config is saved automatically on successful login
+
+**To add a model config (API Key providers):**
+1. Click **+ Add Model Config**
+2. Select the provider, paste your API key, choose a model
 3. Click **Test** to validate
 4. Click **Configure** to save
 

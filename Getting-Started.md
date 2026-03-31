@@ -5,7 +5,7 @@ This guide takes you from zero to a running OpenClaw instance connected to an LL
 ## Prerequisites
 
 - **macOS** (Apple Silicon recommended) or **Linux**
-- An API key from at least one LLM provider (see provider guides in the sidebar)
+- A ChatGPT Plus/Pro subscription (recommended) or an API key from an LLM provider (see provider guides in the sidebar)
 
 > Docker is installed automatically by the install script if not already present.
 
@@ -64,22 +64,31 @@ clawfleet build    # Build locally (offline use or customization)
 
 ## 4. Add an LLM provider
 
-Each OpenClaw instance needs an LLM to power it. You'll add your API key and model as a **Model Config** asset:
+Each OpenClaw instance needs an LLM to power it. The easiest way is to use your existing ChatGPT subscription:
+
+**Option A: ChatGPT (Codex) — Recommended**
+
+1. In the Dashboard sidebar, click **Assets > Model Config**
+2. Click **+ Add Model Config** — ChatGPT (Codex) is selected by default
+3. Choose a model (e.g. `gpt-5.4`)
+4. Click **Login with ChatGPT** — authenticate in the popup window
+5. Done — config is saved automatically
+
+> No API key needed. Uses your ChatGPT Plus ($20/mo) or Pro ($200/mo) subscription.
+
+**Option B: API Key providers**
 
 1. In the Dashboard sidebar, click **Assets > Model Config**
 2. Click **+ Add Model Config**
-3. Fill in:
-   - **Name** — a label for this config (e.g. "Claude Sonnet Production")
-   - **Provider** — select your provider (Anthropic, OpenAI, Google, or DeepSeek)
-   - **API Key** — paste your API key
-   - **Model** — pick from the preset list or enter a custom model name
-4. Click **Test** — you must see "Validated" before you can save
-5. Click **Configure** to save
+3. Select your provider (OpenAI, Anthropic, Google, or DeepSeek)
+4. Paste your API key, choose a model
+5. Click **Test** — you must see "Validated" before you can save
+6. Click **Configure** to save
 
-> **Models are shared** — multiple instances can use the same model config simultaneously. You only need one config per API key + model combination.
+> **Models are shared** — multiple instances can use the same model config simultaneously. You only need one config per provider + model combination.
 
-For step-by-step instructions on getting an API key, see the provider guides:
-[[Anthropic|Provider-Anthropic]] | [[OpenAI|Provider-OpenAI]] | [[Google|Provider-Google]] | [[DeepSeek|Provider-DeepSeek]]
+For step-by-step instructions, see the provider guides:
+[[ChatGPT (Codex) ★|Provider-ChatGPT-Codex]] | [[OpenAI|Provider-OpenAI]] | [[Anthropic|Provider-Anthropic]] | [[Google|Provider-Google]] | [[DeepSeek|Provider-DeepSeek]]
 
 ## 5. Create and configure your first instance
 

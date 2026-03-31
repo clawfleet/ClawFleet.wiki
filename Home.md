@@ -39,8 +39,9 @@ One command installs everything (Docker, CLI, sandbox image) and opens the Dashb
 - [[Soul Archive]] — save, browse, and clone instance souls
 
 ### LLM Provider guides
-- [[Anthropic (Claude)|Provider-Anthropic]] — Claude Opus, Sonnet
+- [[ChatGPT (Codex) ★ Recommended|Provider-ChatGPT-Codex]] — use your ChatGPT subscription, no API key needed
 - [[OpenAI (GPT)|Provider-OpenAI]] — GPT-5.4, o3, GPT-5-mini
+- [[Anthropic (Claude)|Provider-Anthropic]] — Claude Opus, Sonnet
 - [[Google (Gemini)|Provider-Google]] — Gemini 3.1 Pro, Gemini 3 Flash
 - [[DeepSeek|Provider-DeepSeek]] — DeepSeek Chat, DeepSeek Reasoner
 

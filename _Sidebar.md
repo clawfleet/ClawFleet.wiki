@@ -8,8 +8,9 @@
 
 **LLM Providers**
 
-- [[Anthropic (Claude)|Provider-Anthropic]]
+- [[ChatGPT (Codex) ★|Provider-ChatGPT-Codex]]
 - [[OpenAI (GPT)|Provider-OpenAI]]
+- [[Anthropic (Claude)|Provider-Anthropic]]
 - [[Google (Gemini)|Provider-Google]]
 - [[DeepSeek|Provider-DeepSeek]]
 
