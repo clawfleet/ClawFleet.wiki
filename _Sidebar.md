@@ -11,7 +11,7 @@
 - [[ChatGPT (Codex) ★|Provider-ChatGPT-Codex]]
 - [[OpenAI (GPT)|Provider-OpenAI]]
 - [[Anthropic (Claude)|Provider-Anthropic]]
-- [[Google (Gemini)|Provider-Google]]
+- [[Google AI Studio|Provider-Google]]
 - [[DeepSeek|Provider-DeepSeek]]
 
 **Messaging Channels**

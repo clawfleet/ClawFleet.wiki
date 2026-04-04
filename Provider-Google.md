@@ -1,6 +1,6 @@
-# Google (Gemini)
+# Google AI Studio
 
-Use Google's Gemini models to power your OpenClaw instances.
+Use Google AI Studio's Gemini models to power your OpenClaw instances. Free tier available — no credit card required.
 
 ## Overview
 

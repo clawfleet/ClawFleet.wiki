@@ -28,7 +28,7 @@ A model config stores an LLM provider + API key + model combination.
 **Key points:**
 - **Models are shared** — multiple instances can use the same model config simultaneously
 - **Validation required** — you must click **Test** and see "Validated" before saving
-- **Supported providers:** ChatGPT (Codex), OpenAI, Anthropic, Google, DeepSeek
+- **Supported providers:** ChatGPT (Codex), OpenAI, Anthropic, Google AI Studio, DeepSeek
 - **ChatGPT (Codex)** is the recommended provider — uses your existing ChatGPT subscription via OAuth login, no API key needed
 - **Custom models** — type any model name in the Model field; presets are suggestions, not a hard limit
 
@@ -39,7 +39,7 @@ A model config stores an LLM provider + API key + model combination.
 | ChatGPT (Codex) ★ | OAuth (ChatGPT login) | `gpt-5.4`, `o3`, `gpt-5-mini` |
 | OpenAI | API Key (`sk-*`) | `gpt-5.4`, `o3`, `gpt-5-mini` |
 | Anthropic | API Key | `claude-opus-4-6`, `claude-sonnet-4-6` |
-| Google | API Key | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
+| Google AI Studio | API Key | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
 | DeepSeek | API Key | `deepseek-chat`, `deepseek-reasoner` |
 
 **To add a model config (ChatGPT Codex):**

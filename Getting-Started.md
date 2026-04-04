@@ -80,7 +80,7 @@ Each OpenClaw instance needs an LLM to power it. The easiest way is to use your 
 
 1. In the Dashboard sidebar, click **Assets > Model Config**
 2. Click **+ Add Model Config**
-3. Select your provider (OpenAI, Anthropic, Google, or DeepSeek)
+3. Select your provider (OpenAI, Anthropic, Google AI Studio, or DeepSeek)
 4. Paste your API key, choose a model
 5. Click **Test** — you must see "Validated" before you can save
 6. Click **Configure** to save
@@ -88,7 +88,7 @@ Each OpenClaw instance needs an LLM to power it. The easiest way is to use your 
 > **Models are shared** — multiple instances can use the same model config simultaneously. You only need one config per provider + model combination.
 
 For step-by-step instructions, see the provider guides:
-[[ChatGPT (Codex) ★|Provider-ChatGPT-Codex]] | [[OpenAI|Provider-OpenAI]] | [[Anthropic|Provider-Anthropic]] | [[Google|Provider-Google]] | [[DeepSeek|Provider-DeepSeek]]
+[[ChatGPT (Codex) ★|Provider-ChatGPT-Codex]] | [[OpenAI|Provider-OpenAI]] | [[Anthropic|Provider-Anthropic]] | [[Google AI Studio|Provider-Google]] | [[DeepSeek|Provider-DeepSeek]]
 
 ## 5. Create and configure your first instance
 
