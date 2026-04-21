@@ -4,16 +4,17 @@
 
 🌐 [clawfleet.io](https://clawfleet.io) · 💬 [Discord](https://discord.gg/b5ZSRyrqbt)
 
-ClawFleet lets you deploy and manage a fleet of isolated [OpenClaw](https://github.com/openclaw/openclaw) instances on a single machine. No cloud bills, no new hardware, no SaaS subscriptions — only the resources you already have.
+ClawFleet lets you deploy and manage a fleet of AI agent instances on a single machine. Supports both [OpenClaw](https://github.com/openclaw/openclaw) and [Hermes Agent](https://github.com/NousResearch/hermes-agent) — run them side by side in one unified dashboard. No cloud bills, no new hardware, no SaaS subscriptions.
 
-If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an entire OpenClaw fleet in minutes and connect each instance to the messaging platforms you already use.
+If you have a Mac with Apple Silicon (or any Linux machine), you can spin up an entire AI fleet in minutes.
 
 ## What you get
 
-- **Multiple AI assistants** running simultaneously, each with its own persona, skills, LLM provider, and messaging channel
-- **Full isolation** — every instance runs in its own Docker container with a dedicated desktop
+- **Multi-runtime Fleet** — run OpenClaw and Hermes Agent instances together, each in its own isolated container
+- **Full isolation** — every instance runs in its own Docker container with dedicated storage and networking
 - **Zero extra cost** — the only ongoing expense is LLM API usage (and some providers offer free tiers)
 - **Web Dashboard** — manage everything from your browser
+- **`clawfleet shell`** — interactive terminal access into any instance (Hermes TUI chat or OpenClaw bash)
 
 ## Quickstart
 

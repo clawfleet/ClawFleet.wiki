@@ -96,9 +96,12 @@ For step-by-step instructions, see the provider guides:
 
 1. In the sidebar, click **Fleet > Instances**
 2. Click **+ Create Instances**
-3. Enter the number of instances (start with 1) and click **Create**
+3. Select a **Runtime**: OpenClaw (default) or Hermes Agent
+4. Enter the number of instances (start with 1) and click **Create**
 
 > Each instance uses ~4 GB RAM and 2 CPU cores when idle.
+>
+> **Hermes instances** are configured through the Hermes native Dashboard — click the ⚕ Dashboard button on the instance card. You can also use `clawfleet shell <name>` for interactive CLI access.
 
 ### Configure
 
