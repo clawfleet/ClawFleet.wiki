@@ -54,8 +54,8 @@ Click **Delete** to permanently remove a soul.
 
 ```bash
 # Save a soul
-clawfleet snapshot save claw-1 --name "Desmond The Engineer"
-clawfleet snapshot save claw-1 --name "工程师之魂" --description "Senior engineer config"
+clawfleet snapshot save openclaw-1 --name "Desmond The Engineer"
+clawfleet snapshot save openclaw-1 --name "工程师之魂" --description "Senior engineer config"
 
 # List all souls
 clawfleet snapshot list

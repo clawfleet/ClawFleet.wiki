@@ -6,6 +6,11 @@
 - [[Characters & Skills]]
 - [[Soul Archive]]
 
+**Runtimes**
+
+- [[OpenClaw|Runtime-OpenClaw]]
+- [[Hermes|Runtime-Hermes]]
+
 **LLM Providers**
 
 - [[ChatGPT (Codex) ★|Provider-ChatGPT-Codex]]

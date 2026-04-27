@@ -1,6 +1,8 @@
 # Getting Started
 
-This guide takes you from zero to a running OpenClaw instance connected to an LLM provider.
+This guide takes you from zero to a running agent — either an [[OpenClaw|Runtime-OpenClaw]] bot inside your group chat, or a [[Hermes|Runtime-Hermes]] personal assistant in your terminal — connected to an LLM provider.
+
+The walkthrough below uses OpenClaw as the worked example because it has the deepest Dashboard integration today. If you'd rather start with Hermes, the path is identical through step 4; step 5 differs and is described in [[Runtime-Hermes]].
 
 ## Prerequisites
 
@@ -64,7 +66,7 @@ clawfleet build    # Build locally (offline use or customization)
 
 ## 4. Add an LLM provider
 
-Each OpenClaw instance needs an LLM to power it. The easiest way is to use your existing ChatGPT subscription:
+Each instance needs an LLM to power it. The easiest way is to use your existing ChatGPT subscription:
 
 **Option A: ChatGPT (Codex) — Recommended**
 
@@ -87,6 +89,8 @@ Each OpenClaw instance needs an LLM to power it. The easiest way is to use your 
 
 > **Models are shared** — multiple instances can use the same model config simultaneously. You only need one config per provider + model combination.
 
+> **ChatGPT (Codex) is OpenClaw-only.** Hermes uses standard API-key providers; pick Anthropic, Google AI Studio, OpenAI, or DeepSeek for Hermes instances. See [[Runtime-Hermes]] for the full provider list.
+
 For step-by-step instructions, see the provider guides:
 [[ChatGPT (Codex) ★|Provider-ChatGPT-Codex]] | [[OpenAI|Provider-OpenAI]] | [[Anthropic|Provider-Anthropic]] | [[Google AI Studio|Provider-Google]] | [[DeepSeek|Provider-DeepSeek]]
 
@@ -99,30 +103,45 @@ For step-by-step instructions, see the provider guides:
 3. Select a **Runtime**: OpenClaw (default) or Hermes Agent
 4. Enter the number of instances (start with 1) and click **Create**
 
-> Each instance uses ~4 GB RAM and 2 CPU cores when idle.
->
-> **Hermes instances** are configured through the Hermes native Dashboard — click the ⚕ Dashboard button on the instance card. You can also use `clawfleet shell <name>` for interactive CLI access.
+Instances are named by runtime: `openclaw-1`, `openclaw-2`, ... or `hermes-1`, `hermes-2`, ... and are grouped under their runtime's section header on the Fleet page.
 
-### Configure
+> Each OpenClaw instance is bigger than each Hermes instance — OpenClaw bundles a full XFCE desktop and Chromium for browser-driving skills, Hermes is headless. See the [[FAQ]] for measured numbers.
+
+### Configure (OpenClaw path)
 
 1. On the instance card, click **Configure**
 2. Select a **Model Config** from your asset pool
-3. Optionally select a **Channel Config** (if you've added one — see channel guides)
+3. Optionally select a **Character Config** (assigns a persona) and **Channel Config**
 4. Click **Configure**
 
 ClawFleet will automatically:
 - Set up the LLM provider and model
+- Render the character into `SOUL.md`
 - Enable and connect the messaging channel (if selected)
 - Set DM and group policies to "open" so the bot responds to all messages
 - Start the OpenClaw gateway
 
-### Access the desktop
+### Configure (Hermes path)
 
-Click **Desktop** on the instance card to open the embedded noVNC desktop in your browser. You can also open it in a new tab.
+For Hermes instances, ClawFleet's Configure dialog offers a quick model + channel setup; deeper configuration happens in Hermes's own native Dashboard:
+
+1. Click **Configure** on the Hermes instance card to set model + channel (Discord, Telegram, or Slack)
+2. For credentials beyond a single API key, scheduled cron jobs, personality (`SOUL.md`), terminal backend selection, or a channel beyond those three — click the **⚕ Dashboard** button on the instance card to open Hermes's native UI on the host port shown on the card
+3. To chat with Hermes from your terminal (TUI mode), run:
+   ```bash
+   clawfleet shell hermes-1
+   ```
+
+See [[Runtime-Hermes]] for the full Hermes setup walkthrough.
+
+### Access the desktop (OpenClaw only)
+
+Click **Desktop** on an OpenClaw instance card to open the embedded noVNC desktop in your browser — useful for skills that browse, draft on the Canvas, or run cron jobs. Hermes instances are headless; their native Dashboard takes the place of a desktop.
 
 ## Next steps
 
-- **Add a messaging channel** — connect your instance to Telegram, Discord, Slack, or Lark. See the channel guides in the sidebar.
-- **Scale up** — create more instances and assign different channels to build your AI workforce.
+- **Pick the right runtime for the next instance** — read [[Runtime-OpenClaw]] vs [[Runtime-Hermes]] to understand when each shines, then create instances accordingly.
+- **Add a messaging channel** — connect an OpenClaw instance to Telegram, Discord, Slack, Lark, or any of 24+ channels. See the channel guides in the sidebar.
+- **Scale up** — run OpenClaw and Hermes side by side. The Dashboard groups them by runtime so you can manage a mixed fleet.
 - **Explore the Dashboard** — see the [[Dashboard Guide]] for a full walkthrough.
 - **Visit the website** — [clawfleet.io](https://clawfleet.io) for project updates and community links.

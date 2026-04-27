@@ -39,6 +39,10 @@ One command installs everything (Docker, CLI, sandbox image) and opens the Dashb
 - [[Characters & Skills]] — persona system and skill management
 - [[Soul Archive]] — save, browse, and clone instance souls
 
+### Runtimes
+- [[OpenClaw|Runtime-OpenClaw]] — channel-native agent ensemble that lives inside group chats
+- [[Hermes|Runtime-Hermes]] — single-user learning agent with cross-session memory
+
 ### LLM Provider guides
 - [[ChatGPT (Codex) ★ Recommended|Provider-ChatGPT-Codex]] — use your ChatGPT subscription, no API key needed
 - [[OpenAI (GPT)|Provider-OpenAI]] — GPT-5.4, o3, GPT-5-mini
