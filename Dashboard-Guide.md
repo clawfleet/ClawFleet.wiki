@@ -40,7 +40,7 @@ A model config stores an LLM provider + API key + model combination.
 | OpenAI | API Key (`sk-*`) | `gpt-5.4`, `o3`, `gpt-5-mini` |
 | Anthropic | API Key | `claude-opus-4-6`, `claude-sonnet-4-6` |
 | Google AI Studio | API Key | `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro` |
-| DeepSeek | API Key | `deepseek-chat`, `deepseek-reasoner` |
+| DeepSeek | API Key | `deepseek-v4-pro` (default), `deepseek-v4-flash`, `deepseek-chat`, `deepseek-reasoner` |
 
 **To add a model config (ChatGPT Codex):**
 1. Click **+ Add Model Config**

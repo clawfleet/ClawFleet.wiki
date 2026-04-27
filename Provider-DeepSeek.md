@@ -7,7 +7,7 @@ Use DeepSeek's models to power your OpenClaw instances.
 | Detail | Value |
 |--------|-------|
 | Provider name in ClawFleet | `deepseek` |
-| Preset models | `deepseek-chat`, `deepseek-reasoner` |
+| Preset models | `deepseek-v4-pro` (default), `deepseek-v4-flash`, `deepseek-chat`, `deepseek-reasoner` |
 | API docs | [platform.deepseek.com/api-docs](https://platform.deepseek.com/api-docs) |
 
 ## Step 1: Get an API key
@@ -26,10 +26,10 @@ Use DeepSeek's models to power your OpenClaw instances.
 2. In the sidebar, click **Assets > Model Config**
 3. Click **+ Add Model Config**
 4. Fill in the form:
-   - **Name**: e.g. "DeepSeek Chat"
+   - **Name**: e.g. "DeepSeek V4 Pro"
    - **Provider**: select **DeepSeek**
    - **API Key**: paste your API key
-   - **Model**: select `deepseek-chat` (recommended) or `deepseek-reasoner`
+   - **Model**: defaults to `deepseek-v4-pro`; `deepseek-v4-flash` is the lower-cost option, and the legacy `deepseek-chat` / `deepseek-reasoner` ids remain selectable
 5. Click **Test** — wait for "Validated" to appear
 6. Click **Configure** to save
 
@@ -44,8 +44,9 @@ Use DeepSeek's models to power your OpenClaw instances.
 ## Pricing notes
 
 - DeepSeek offers very competitive pricing compared to other providers
-- `deepseek-chat` (DeepSeek-V3) is the general-purpose model — good quality at low cost
-- `deepseek-reasoner` (DeepSeek-R1) is the reasoning model — excels at complex multi-step tasks
+- `deepseek-v4-pro` is the current flagship — best quality, recommended default
+- `deepseek-v4-flash` is the lower-latency, lower-cost V4 variant — good for high-volume use
+- `deepseek-chat` and `deepseek-reasoner` are the legacy V3-era ids; DeepSeek has flagged them as deprecated but continues to honor them for backward compatibility
 - Check [platform.deepseek.com](https://platform.deepseek.com/) for current rates
 
 ## Troubleshooting
